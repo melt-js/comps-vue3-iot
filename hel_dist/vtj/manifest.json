@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-iot",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Iot",
   "assetsLibrary": "MeltCompsVue3IotMaterial",
   "components": [
@@ -9,10 +9,9 @@
     "IotGauge",
     "IotMetricCard",
     "IotWebTopoEdit",
-    "IotWebTopoPreview",
-    "IotApp"
+    "IotWebTopoPreview"
   ],
-  "material": "7c7c677c9f0d8028/material.js",
-  "hel": "7c7c677c9f0d8028/hel.js",
-  "umd": "7c7c677c9f0d8028/umd.js"
+  "material": "55e55ea6692d42c7/material.js",
+  "hel": "55e55ea6692d42c7/hel.js",
+  "umd": "55e55ea6692d42c7/umd.js"
 }
