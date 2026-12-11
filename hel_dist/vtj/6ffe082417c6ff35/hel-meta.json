@@ -6,7 +6,7 @@
     "online_version": "2026.12.9-1",
     "build_version": "2026.12.9-1",
     "platform": "unpkg",
-    "create_at": "2026-12-09T12:39:52.772Z"
+    "create_at": "2026-12-11T16:00:33.053Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
@@ -21,12 +21,12 @@
       "iframeSrc": "",
       "chunkCssSrcList": [],
       "chunkJsSrcList": [
-        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-2ISw3kcv.js",
-        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/__uno-BhLX1tGz.js",
-        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/components-topology-Bv9b_x8W.js",
+        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-D5towb3s.js",
+        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/components-topology-KsAOWXOK.js",
         "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/shared-runtime-B7tbKMjx.js",
         "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/vendor-Dgk8SOGf.js",
-        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/vendor-topology-DEwOWdnI.js"
+        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/vendor-topology-BlRoXfBK.js",
+        "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/__uno-BhLX1tGz.js"
       ],
       "staticCssSrcList": [],
       "staticJsSrcList": [],
@@ -46,7 +46,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-2ISw3kcv.js",
+            "src": "https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-D5towb3s.js",
             "type": "module",
             "crossorigin": ""
           }
@@ -87,8 +87,8 @@
       "srvModSrcList": [],
       "srvModSrcIndex": ""
     },
-    "html_content": "<!doctype html>\n<!-- hel-standalone：给 src/style.css 里的调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->\n<html lang=\"en\" class=\"hel-standalone\">\n  <head>\n    <!--\n      vue 被 external 成 window.Vue，独立访问本页时由这里的 CDN 提供运行时；\n      data-helappend=\"0\"：宿主通过 hel 解析本页时跳过该脚本，\n      使用宿主 bindVueRuntime 注入的那一份 vue，避免双 vue 导致响应式失效。\n    -->\n    <script\n      data-helappend=\"0\"\n      src=\"https://unpkg.com/vue@3.5.44/dist/vue.global.prod.js\"\n    ></script>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/favicon.ico\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-iot</title>\n    <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-2ISw3kcv.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/__uno-BhLX1tGz.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/shared-runtime-B7tbKMjx.js\">\n    </head>\n  <body>\n    <div id=\"app\"></div>\n  </body>\n</html>\n",
-    "create_at": "2026-12-09T12:39:52.772Z",
+    "html_content": "<!doctype html>\r\n<!-- hel-standalone：给 src/style.css 里的调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->\r\n<html lang=\"en\" class=\"hel-standalone\">\r\n  <head>\r\n    <!--\r\n      vue 被 external 成 window.Vue，独立访问本页时由这里的 CDN 提供运行时；\r\n      data-helappend=\"0\"：宿主通过 hel 解析本页时跳过该脚本，\r\n      使用宿主 bindVueRuntime 注入的那一份 vue，避免双 vue 导致响应式失效。\r\n    -->\r\n    <script\r\n      data-helappend=\"0\"\r\n      src=\"https://unpkg.com/vue@3.5.44/dist/vue.global.prod.js\"\r\n    ></script>\r\n    <meta charset=\"UTF-8\" />\r\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/favicon.ico\" />\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\r\n    <title>comps-vue3-iot</title>\r\n    <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/index-D5towb3s.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/__uno-BhLX1tGz.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-iot/hel_dist/assets/shared-runtime-B7tbKMjx.js\">\n    </head>\r\n  <body>\r\n    <div id=\"app\"></div>\r\r\n  </body>\r\n</html>\r\n",
+    "create_at": "2026-12-11T16:00:33.053Z",
     "desc": "this version meta is created by hel-dev-utils@5.4.3"
   }
 }

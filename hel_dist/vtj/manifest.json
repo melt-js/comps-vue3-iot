@@ -9,9 +9,15 @@
     "IotGauge",
     "IotMetricCard",
     "IotWebTopoEdit",
-    "IotWebTopoPreview"
+    "IotWebTopoPreview",
+    "IotPlaybackControls",
+    "IotTopicTable",
+    "IotMessageInspector",
+    "IotDiagnosticsPanel",
+    "IotStateTimeline",
+    "IotTelemetryPlot"
   ],
-  "material": "55e55ea6692d42c7/material.js",
-  "hel": "55e55ea6692d42c7/hel.js",
-  "umd": "55e55ea6692d42c7/umd.js"
+  "material": "6ffe082417c6ff35/material.js",
+  "hel": "6ffe082417c6ff35/hel.js",
+  "umd": "6ffe082417c6ff35/umd.js"
 }
